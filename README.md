@@ -50,3 +50,14 @@
 
 글 · 안상선 ((주)M-Robo 대표) · [www.ahnboat.xyz](https://www.ahnboat.xyz) · [www.m-robo.com](https://www.m-robo.com)
 캐릭터 그림: 연구실 캐릭터 팩 (저작권자 허락 없이 사용할 수 없음)
+
+## 그림 만들기 (OpenAI 이미지 API)
+
+```
+pip install openai pillow
+export OPENAI_API_KEY=sk-...
+python tools/gen_images.py          # 표지 + 장면 3장
+python tools/gen_images.py cover_01 # 하나만 다시
+```
+
+지시문은 `IMAGE_PROMPTS.md`, 캐릭터 참고 그림은 `tools/refs/`. 결과는 `assets/`에 맞는 크기로 저장되고 `cover_manifest.json` 상태가 바뀝니다. 장면 그림은 파일이 생기면 페이지에 자동으로 나타납니다.
