@@ -1,0 +1,5 @@
+item,y2014,y2015,change,source
+heat_illness_patients,561,1056,+88%,원자료 표1
+heat_illness_deaths,1,11,+1000%,원자료 표1
+heat_wave_days,7.4,10.1,+2.7일,원자료 표1
+jindo_solar_generation,323524872,355591080,+9.9%,공공데이터포털 발전소 발전량 현황(진도태양광)

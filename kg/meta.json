@@ -1,0 +1,39 @@
+{
+ "title": "폭염이 아니라 '폭염 피해'를 예보한다",
+ "number": "01",
+ "series": "폭염 연구실",
+ "about": [
+  "lab:method/heat-damage-forecast",
+  "lab:concept/risk-score",
+  "lab:method/solar-energy-proxy",
+  "lab:method/vulnerability-weight",
+  "lab:method/button-chatbot"
+ ],
+ "basedOn": [
+  "mrobo2018hackathon"
+ ],
+ "educationalLevel": "입문",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "date": "2026-12-04",
+ "version": "1.0",
+ "language": [
+  "ko"
+ ],
+ "license": "",
+ "url": "https://adminmrobo.github.io/heat_wave_lab/",
+ "registry": "KG_00_registry 0.2",
+ "learningResourceType": "interactive explainer",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 폭염이 아니라 '폭염 피해'를 예보한다. 폭염 연구실 01, v1.0."
+}

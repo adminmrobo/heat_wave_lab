@@ -1,0 +1,218 @@
+[
+ {
+  "id": "mrobo2018hackathon",
+  "type": "report",
+  "title": "공공데이터를 활용한 폭염 피해 예측 모델 개발 (2018 Asia Open Data Hackathon 참가신청서)",
+  "author": [
+   {
+    "literal": "(주)M-Robo"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "lab": {
+   "work": "lab:work/mrobo2018hackathon",
+   "role": "primary",
+   "supports": [
+    "lab:claim/solar-up-9-9",
+    "lab:claim/patients-up-88",
+    "lab:claim/positive-relation",
+    "lab:claim/heat-alert-2008"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "페이지 출처 목록에서 옮김",
+   "checkedSource": "page"
+  }
+ },
+ {
+  "id": "moneyrobo2022sunbot",
+  "type": "webpage",
+  "title": "데이터 저널리즘 : 오픈데이터 — Project #2 Sun-Bot",
+  "author": [
+   {
+    "literal": "Money-Robo"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "lab": {
+   "work": "lab:work/moneyrobo2022sunbot",
+   "role": "background",
+   "supports": [
+    "lab:claim/hackathon-award",
+    "lab:claim/heat-alert-2008"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "페이지 출처 목록에서 옮김",
+   "checkedSource": "page"
+  },
+  "container-title": "money-robo.com"
+ },
+ {
+  "id": "kdca2025heat",
+  "type": "report",
+  "title": "2025년 온열질환 응급실감시체계 운영 결과",
+  "author": [
+   {
+    "literal": "질병관리청"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "lab": {
+   "work": "lab:work/kdca2025heat",
+   "role": "data",
+   "supports": [
+    "lab:claim/kdca-2018-4526"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "페이지 출처 목록에서 옮김",
+   "checkedSource": "page"
+  }
+ },
+ {
+  "id": "kosis2024elderly",
+  "type": "dataset",
+  "title": "e-지방지표 고령인구비율",
+  "author": [
+   {
+    "literal": "국가데이터처(통계청)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "lab": {
+   "work": "lab:work/kosis2024elderly",
+   "role": "data",
+   "supports": [
+    "lab:claim/elderly-ratio-2024"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "페이지 출처 목록에서 옮김",
+   "checkedSource": "page"
+  },
+  "container-title": "KOSIS"
+ },
+ {
+  "id": "datagokr2016solar",
+  "type": "dataset",
+  "title": "발전소 발전량 현황 (진도태양광 발전소)",
+  "author": [
+   {
+    "literal": "공공데이터포털"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "lab": {
+   "work": "lab:work/datagokr2016solar",
+   "role": "data",
+   "supports": [
+    "lab:claim/solar-up-9-9"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "페이지 출처 목록에서 옮김",
+   "checkedSource": "page"
+  },
+  "container-title": "data.go.kr"
+ },
+ {
+  "id": "southkorea2013maps",
+  "type": "dataset",
+  "title": "southkorea-maps / seoul-maps (KOSTAT 2013 경계)",
+  "author": [
+   {
+    "literal": "southkorea"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "lab": {
+   "work": "lab:work/southkorea2013maps",
+   "role": "figure",
+   "supports": [],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "페이지 출처 목록에서 옮김",
+   "checkedSource": "page"
+  },
+  "container-title": "GitHub"
+ }
+]

@@ -1,0 +1,1772 @@
+{
+ "version": "1.0",
+ "page": "heat_wave_lab_01",
+ "nodes": [
+  {
+   "id": "lab:concept/heat-wave",
+   "type": "Concept",
+   "label": {
+    "ko": "폭염",
+    "en": "Heat wave"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#why",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "여름철 통상 33℃ 이상의 고온이 이어지는 상태."
+   }
+  },
+  {
+   "id": "lab:concept/heat-illness",
+   "type": "Concept",
+   "label": {
+    "ko": "온열질환",
+    "en": "Heat-related illness"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#why",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "열사병·열탈진·열실신처럼 더위에 오래 노출되어 생기는 급성 질환."
+   }
+  },
+  {
+   "id": "lab:concept/urban-heat-island",
+   "type": "Concept",
+   "label": {
+    "ko": "열섬현상",
+    "en": "Urban heat island"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#why",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "도심이 주변보다 더 뜨거워지는 현상."
+   }
+  },
+  {
+   "id": "lab:concept/heat-wave-alert",
+   "type": "Term",
+   "label": {
+    "ko": "폭염특보",
+    "en": "Heat wave warning"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#why",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ]
+  },
+  {
+   "id": "lab:method/heat-wave-forecast",
+   "type": "Method",
+   "label": {
+    "ko": "폭염예측시스템 (폭염 예보)",
+    "en": "Heat wave forecasting system"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "기상 빅데이터로 폭염 시작·종료일과 폭염일수를 예측하는 정부 시스템."
+   }
+  },
+  {
+   "id": "lab:method/heat-damage-forecast",
+   "type": "Method",
+   "label": {
+    "ko": "폭염 피해 예보",
+    "en": "Heat-damage forecasting"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "같은 더위가 누구에게 얼마나 위험한지 피해(Y)를 예측 대상으로 삼는 방법."
+   }
+  },
+  {
+   "id": "lab:concept/risk-score",
+   "type": "Concept",
+   "label": {
+    "ko": "위험 점수 (RISK SCORE)",
+    "en": "Heat-damage risk score"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#bigpic",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "더위의 세기·지역 정보·기상 정보를 합쳐 피해 가능성을 하나의 숫자로 나타낸 값."
+   },
+   "altLabel": {
+    "ko": [
+     "RISK SCORE"
+    ]
+   }
+  },
+  {
+   "id": "lab:method/solar-energy-proxy",
+   "type": "Method",
+   "label": {
+    "ko": "태양광 발전량 대리 지표",
+    "en": "Solar generation as a heat-intensity proxy"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "태양광 발전소의 시간대별 발전량을 그 지역에 쏟아진 햇볕 에너지의 신호로 쓰는 방법."
+   },
+   "altLabel": {
+    "ko": [
+     "폭염의 강도",
+     "햇볕 계량기"
+    ]
+   }
+  },
+  {
+   "id": "lab:concept/public-data",
+   "type": "Concept",
+   "label": {
+    "ko": "공공데이터",
+    "en": "Open government data"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s2",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "정부·공공기관이 만들어 누구나 쓸 수 있게 공개한 데이터."
+   }
+  },
+  {
+   "id": "lab:concept/percent-change",
+   "type": "Concept",
+   "label": {
+    "ko": "증가율",
+    "en": "Percent change"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s2",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "(올해 − 작년) ÷ 작년 × 100."
+   }
+  },
+  {
+   "id": "lab:concept/cumulative-energy",
+   "type": "Concept",
+   "label": {
+    "ko": "누적 에너지 (곡선 아래 넓이)",
+    "en": "Cumulative daily energy"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "시간대별 에너지를 하루 동안 더한 값."
+   }
+  },
+  {
+   "id": "lab:method/regression",
+   "type": "Method",
+   "label": {
+    "ko": "회귀 (선 맞추기)",
+    "en": "Linear regression"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "점들 사이를 가장 잘 지나는 직선 Ŷ = a + b·X를 찾아 X로 Y를 설명·예측하는 방법."
+   }
+  },
+  {
+   "id": "lab:concept/least-squares",
+   "type": "Concept",
+   "label": {
+    "ko": "최소제곱",
+    "en": "Least squares"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "빗나감을 제곱해 더한 값이 가장 작은 선을 고르는 규칙."
+   }
+  },
+  {
+   "id": "lab:concept/r-squared",
+   "type": "Concept",
+   "label": {
+    "ko": "설명력 R²",
+    "en": "Coefficient of determination"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s3",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "Y의 차이 가운데 선이 설명하는 몫."
+   }
+  },
+  {
+   "id": "lab:concept/correlation-vs-causation",
+   "type": "Concept",
+   "label": {
+    "ko": "상관과 인과의 구별",
+    "en": "Correlation vs causation"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#aiJudge",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "함께 늘어난 것과 원인인 것은 다르다."
+   }
+  },
+  {
+   "id": "lab:method/vulnerability-weight",
+   "type": "Method",
+   "label": {
+    "ko": "지역 가중치 (약한 정도)",
+    "en": "Regional vulnerability weighting"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "위험 = 에너지 × (1 + w × (고령비율 − 20) ÷ 10) × 도심 가중."
+   }
+  },
+  {
+   "id": "lab:concept/elderly-ratio",
+   "type": "Term",
+   "label": {
+    "ko": "고령인구비율",
+    "en": "Share of population aged 65+"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s4",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "전체 인구 가운데 65세 이상 인구의 비율."
+   }
+  },
+  {
+   "id": "lab:method/risk-map",
+   "type": "Method",
+   "label": {
+    "ko": "폭염 피해 위험 지도",
+    "en": "Heat-damage risk choropleth"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "시도별 위험 점수를 색으로 칠해 비교하는 지도."
+   }
+  },
+  {
+   "id": "lab:method/button-chatbot",
+   "type": "Method",
+   "label": {
+    "ko": "버튼식 챗봇",
+    "en": "Button-based chatbot"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "정해진 질문을 버튼으로 묻고 답하는 챗봇."
+   }
+  },
+  {
+   "id": "lab:method/robot-journalism",
+   "type": "Method",
+   "label": {
+    "ko": "로봇저널리즘",
+    "en": "Robot journalism (template generation)"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "조건으로 문장 틀을 고르고 빈 자리에 값을 넣어 글을 자동으로 쓰는 기술."
+   }
+  },
+  {
+   "id": "lab:concept/red-zone",
+   "type": "Concept",
+   "label": {
+    "ko": "레드존",
+    "en": "Red zone (heat-risk area)"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s5",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "지도 위에 표시한 폭염 위험 지역."
+   },
+   "altLabel": {
+    "ko": [
+     "RED-ZONE"
+    ]
+   }
+  },
+  {
+   "id": "lab:concept/location-as-problem",
+   "type": "Concept",
+   "label": {
+    "ko": "장소 문제로 다시 정의",
+    "en": "Reframing as a location problem"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "위험할 때 안전한 곳으로 옮기게 하는 것을 목표로 삼는 관점."
+   }
+  },
+  {
+   "id": "lab:concept/mvp",
+   "type": "Term",
+   "label": {
+    "ko": "MVP (가장 작은 시제품)",
+    "en": "Minimum viable product"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#easy",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ]
+  },
+  {
+   "id": "lab:limitation/heat-days-binary",
+   "type": "Limitation",
+   "label": {
+    "ko": "폭염일은 0/1 두 값뿐",
+    "en": "Heat-day flag is binary"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "definition": {
+    "ko": "34℃와 38℃를 구별하지 못한다."
+   }
+  },
+  {
+   "id": "lab:limitation/single-station",
+   "type": "Limitation",
+   "label": {
+    "ko": "발전소 한 지점의 기록",
+    "en": "Single-station proxy"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ]
+  },
+  {
+   "id": "lab:limitation/two-years-only",
+   "type": "Limitation",
+   "label": {
+    "ko": "두 해 자료로는 증명 불가",
+    "en": "Only two years of data"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#aiJudge",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ]
+  },
+  {
+   "id": "lab:limitation/one-line-for-all",
+   "type": "Limitation",
+   "label": {
+    "ko": "모든 지역에 같은 기울기",
+    "en": "One slope for all regions"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ]
+  },
+  {
+   "id": "lab:limitation/location-privacy",
+   "type": "Limitation",
+   "label": {
+    "ko": "위치 정보 보호",
+    "en": "Location privacy"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ]
+  },
+  {
+   "id": "lab:claim/kdca-2018-4526",
+   "type": "Claim",
+   "label": {
+    "ko": "2018년 온열질환자 4,526명, 추정 사망 48명 (응급실 감시 이래 최다)",
+    "en": "2018: 4,526 heat-illness cases, 48 estimated deaths"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#why",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "source": [
+    {
+     "ref": "kdca2025heat",
+     "loc": "연도별 표"
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/solar-up-9-9",
+   "type": "Claim",
+   "label": {
+    "ko": "진도 태양광 발전량 2014→2015년 9.9% 증가",
+    "en": "Jindo solar generation +9.9% (2014→2015)"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "source": [
+    {
+     "ref": "mrobo2018hackathon",
+     "loc": "표 1"
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/patients-up-88",
+   "type": "Claim",
+   "label": {
+    "ko": "온열질환자 2014년 561명 → 2015년 1,056명 (88% 증가)",
+    "en": "Heat-illness cases +88% (2014→2015)"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "source": [
+    {
+     "ref": "mrobo2018hackathon",
+     "loc": "표 1"
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/positive-relation",
+   "type": "Claim",
+   "label": {
+    "ko": "태양광 에너지와 폭염 피해는 양(+)의 관계가 있는 것으로 판단됨",
+    "en": "Solar energy and heat damage appear positively related"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#aiJudge",
+   "level": 3,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "source": [
+    {
+     "ref": "mrobo2018hackathon",
+     "loc": "7쪽"
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/heat-alert-2008",
+   "type": "Claim",
+   "label": {
+    "ko": "우리나라는 2008년에 폭염특보를 처음 도입",
+    "en": "Korea introduced heat-wave warnings in 2008"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#why",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "source": [
+    {
+     "ref": "mrobo2018hackathon",
+     "loc": "2-2절"
+    },
+    {
+     "ref": "moneyrobo2022sunbot",
+     "loc": "Concept"
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/hackathon-award",
+   "type": "Claim",
+   "label": {
+    "ko": "2018 아시아 오픈 데이터 해커톤 대상(행정안전부 장관상)·HERE상",
+    "en": "Grand prize and HERE award, 2018 Asia Open Data Hackathon"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#summary",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "source": [
+    {
+     "ref": "moneyrobo2022sunbot",
+     "loc": "수상"
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/elderly-ratio-2024",
+   "type": "Claim",
+   "label": {
+    "ko": "2024년 고령인구비율 전남 27.2%로 가장 높고 세종 11.6%로 가장 낮음",
+    "en": "2024 aged-65+ share: highest Jeonnam, lowest Sejong"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s4",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "source": [
+    {
+     "ref": "kosis2024elderly",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:sim/two-towns",
+   "type": "Simulation",
+   "label": {
+    "ko": "같은 여름, 두 동네",
+    "en": "Two towns, same summer"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ]
+  },
+  {
+   "id": "lab:sim/solar-meter",
+   "type": "Simulation",
+   "label": {
+    "ko": "햇볕 계량기",
+    "en": "Daily solar energy meter"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ]
+  },
+  {
+   "id": "lab:sim/regression-fit",
+   "type": "Simulation",
+   "label": {
+    "ko": "점 사이로 선 긋기",
+    "en": "Fit-a-line playground"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ]
+  },
+  {
+   "id": "lab:sim/risk-map",
+   "type": "Simulation",
+   "label": {
+    "ko": "폭염 피해 위험 지도",
+    "en": "Risk map of 17 regions"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ]
+  },
+  {
+   "id": "lab:sim/chatbot",
+   "type": "Simulation",
+   "label": {
+    "ko": "폭염 피해 예보 챗봇 체험",
+    "en": "Heat-damage chatbot demo"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ]
+  },
+  {
+   "id": "lab:sim/duel",
+   "type": "Simulation",
+   "label": {
+    "ko": "대결: 폭염일 vs 태양 에너지",
+    "en": "Duel: heat-day flag vs solar energy"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#duel",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ]
+  },
+  {
+   "id": "lab:analogy/sunlight-meter",
+   "type": "Analogy",
+   "label": {
+    "ko": "햇볕 계량기",
+    "en": "Sunlight meter analogy"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s2",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ]
+  },
+  {
+   "id": "lab:analogy/roof-score",
+   "type": "Analogy",
+   "label": {
+    "ko": "지붕 점수",
+    "en": "Roof score analogy"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s4",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ]
+  },
+  {
+   "id": "lab:question/real-validation",
+   "type": "Question",
+   "label": {
+    "ko": "여러 해·여러 지역 자료로 다시 검증하면 결론이 유지될까?",
+    "en": "Does the result hold across years and regions?"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#outro",
+   "level": 3,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "mentioned",
+   "match": [],
+   "domain": [
+    "data",
+    "stats"
+   ]
+  },
+  {
+   "id": "lab:work/mrobo2018hackathon",
+   "type": "Work",
+   "label": {
+    "ko": "공공데이터를 활용한 폭염 피해 예측 모델 개발 (2018 Asia Open Data Hackathon 참가신청서)",
+    "en": "공공데이터를 활용한 폭염 피해 예측 모델 개발 (2018 Asia Open Data Hackathon 참가신청서)"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/moneyrobo2022sunbot",
+   "type": "Work",
+   "label": {
+    "ko": "데이터 저널리즘 : 오픈데이터 — Project #2 Sun-Bot",
+    "en": "데이터 저널리즘 : 오픈데이터 — Project #2 Sun-Bot"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/kdca2025heat",
+   "type": "Work",
+   "label": {
+    "ko": "2025년 온열질환 응급실감시체계 운영 결과",
+    "en": "2025년 온열질환 응급실감시체계 운영 결과"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/kosis2024elderly",
+   "type": "Work",
+   "label": {
+    "ko": "e-지방지표 고령인구비율",
+    "en": "e-지방지표 고령인구비율"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/datagokr2016solar",
+   "type": "Work",
+   "label": {
+    "ko": "발전소 발전량 현황 (진도태양광 발전소)",
+    "en": "발전소 발전량 현황 (진도태양광 발전소)"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/southkorea2013maps",
+   "type": "Work",
+   "label": {
+    "ko": "southkorea-maps / seoul-maps (KOSTAT 2013 경계)",
+    "en": "southkorea-maps / seoul-maps (KOSTAT 2013 경계)"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/p01-s1-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "피해 예보와 폭염 예보의 차이",
+    "en": "피해 예보와 폭염 예보의 차이"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/p01-s1-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "더위 × 약한 정도 계산",
+    "en": "더위 × 약한 정도 계산"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/p01-s2-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "증가율 계산",
+    "en": "증가율 계산"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/p01-s2-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "태양광 발전량을 쓰는 이유",
+    "en": "태양광 발전량을 쓰는 이유"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/p01-s3-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "회귀식 대입",
+    "en": "회귀식 대입"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/p01-s3-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "상관과 인과",
+    "en": "상관과 인과"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/p01-s4-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "지역 가중 위험 계산",
+    "en": "지역 가중 위험 계산"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/p01-s4-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "가중치 0의 의미",
+    "en": "가중치 0의 의미"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/p01-s5-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "버튼식 챗봇의 이유",
+    "en": "버튼식 챗봇의 이유"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/p01-s5-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "로봇저널리즘의 동작",
+    "en": "로봇저널리즘의 동작"
+   },
+   "page": "heat_wave_lab_01",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:claim/solar-up-9-9",
+   "p": "lab:assertedIn",
+   "o": "lab:work/mrobo2018hackathon",
+   "anchor": "#footer",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/patients-up-88",
+   "p": "lab:assertedIn",
+   "o": "lab:work/mrobo2018hackathon",
+   "anchor": "#footer",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/positive-relation",
+   "p": "lab:assertedIn",
+   "o": "lab:work/mrobo2018hackathon",
+   "anchor": "#footer",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/heat-alert-2008",
+   "p": "lab:assertedIn",
+   "o": "lab:work/mrobo2018hackathon",
+   "anchor": "#footer",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/hackathon-award",
+   "p": "lab:assertedIn",
+   "o": "lab:work/moneyrobo2022sunbot",
+   "anchor": "#footer",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/heat-alert-2008",
+   "p": "lab:assertedIn",
+   "o": "lab:work/moneyrobo2022sunbot",
+   "anchor": "#footer",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/kdca-2018-4526",
+   "p": "lab:assertedIn",
+   "o": "lab:work/kdca2025heat",
+   "anchor": "#footer",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/elderly-ratio-2024",
+   "p": "lab:assertedIn",
+   "o": "lab:work/kosis2024elderly",
+   "anchor": "#footer",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/solar-up-9-9",
+   "p": "lab:assertedIn",
+   "o": "lab:work/datagokr2016solar",
+   "anchor": "#footer",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p01-s1-1",
+   "p": "lab:assesses",
+   "o": "lab:method/heat-damage-forecast",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p01-s1-2",
+   "p": "lab:assesses",
+   "o": "lab:concept/risk-score",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p01-s2-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/percent-change",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p01-s2-2",
+   "p": "lab:assesses",
+   "o": "lab:method/solar-energy-proxy",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p01-s3-1",
+   "p": "lab:assesses",
+   "o": "lab:method/regression",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p01-s3-2",
+   "p": "lab:assesses",
+   "o": "lab:concept/correlation-vs-causation",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p01-s4-1",
+   "p": "lab:assesses",
+   "o": "lab:method/vulnerability-weight",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p01-s4-2",
+   "p": "lab:assesses",
+   "o": "lab:method/risk-map",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p01-s5-1",
+   "p": "lab:assesses",
+   "o": "lab:method/button-chatbot",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p01-s5-2",
+   "p": "lab:assesses",
+   "o": "lab:method/robot-journalism",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/heat-wave",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/heat-illness",
+   "anchor": "#why",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/urban-heat-island",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/heat-illness",
+   "anchor": "#why",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/heat-wave-alert",
+   "p": "lab:partOf",
+   "o": "lab:method/heat-wave-forecast",
+   "anchor": "#why",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/heat-wave-forecast",
+   "p": "lab:contrastsWith",
+   "o": "lab:method/heat-damage-forecast",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/heat-damage-forecast",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/risk-score",
+   "anchor": "#bigpic",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/solar-energy-proxy",
+   "p": "lab:partOf",
+   "o": "lab:concept/risk-score",
+   "anchor": "#bigpic",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/vulnerability-weight",
+   "p": "lab:partOf",
+   "o": "lab:concept/risk-score",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/public-data",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/solar-energy-proxy",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/percent-change",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:claim/solar-up-9-9",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/cumulative-energy",
+   "p": "lab:partOf",
+   "o": "lab:method/solar-energy-proxy",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/solar-energy-proxy",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/single-station",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/solar-energy-proxy",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/regression",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/heat-days-binary",
+   "p": "lab:addressedBy",
+   "o": "lab:method/solar-energy-proxy",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/least-squares",
+   "p": "lab:partOf",
+   "o": "lab:method/regression",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/r-squared",
+   "p": "lab:partOf",
+   "o": "lab:method/regression",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/regression",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/one-line-for-all",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/one-line-for-all",
+   "p": "lab:addressedBy",
+   "o": "lab:method/vulnerability-weight",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/positive-relation",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/two-years-only",
+   "anchor": "#aiJudge",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/two-years-only",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/correlation-vs-causation",
+   "anchor": "#aiJudge",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/elderly-ratio",
+   "p": "lab:partOf",
+   "o": "lab:method/vulnerability-weight",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/urban-heat-island",
+   "p": "lab:partOf",
+   "o": "lab:method/vulnerability-weight",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/vulnerability-weight",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/risk-map",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/risk-map",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/red-zone",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/location-as-problem",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/button-chatbot",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/robot-journalism",
+   "p": "lab:partOf",
+   "o": "lab:method/button-chatbot",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/red-zone",
+   "p": "lab:partOf",
+   "o": "lab:method/button-chatbot",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/button-chatbot",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/location-privacy",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/mvp",
+   "p": "lab:relatedTo",
+   "o": "lab:method/button-chatbot",
+   "anchor": "#summary",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/solar-up-9-9",
+   "p": "lab:supports",
+   "o": "lab:claim/positive-relation",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/patients-up-88",
+   "p": "lab:supports",
+   "o": "lab:claim/positive-relation",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/kdca-2018-4526",
+   "p": "lab:supports",
+   "o": "lab:concept/heat-illness",
+   "anchor": "#why",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/heat-alert-2008",
+   "p": "lab:supports",
+   "o": "lab:concept/heat-wave-alert",
+   "anchor": "#why",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/elderly-ratio-2024",
+   "p": "lab:supports",
+   "o": "lab:concept/elderly-ratio",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/hackathon-award",
+   "p": "lab:supports",
+   "o": "lab:method/heat-damage-forecast",
+   "anchor": "#summary",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/heat-damage-forecast",
+   "p": "lab:demonstratedBy",
+   "o": "lab:sim/two-towns",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/cumulative-energy",
+   "p": "lab:demonstratedBy",
+   "o": "lab:sim/solar-meter",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/regression",
+   "p": "lab:demonstratedBy",
+   "o": "lab:sim/regression-fit",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/risk-map",
+   "p": "lab:demonstratedBy",
+   "o": "lab:sim/risk-map",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/button-chatbot",
+   "p": "lab:demonstratedBy",
+   "o": "lab:sim/chatbot",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/solar-energy-proxy",
+   "p": "lab:demonstratedBy",
+   "o": "lab:sim/duel",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/heat-days-binary",
+   "p": "lab:relatedTo",
+   "o": "lab:sim/duel",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:analogy/sunlight-meter",
+   "p": "lab:analogyOf",
+   "o": "lab:method/solar-energy-proxy",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:analogy/roof-score",
+   "p": "lab:analogyOf",
+   "o": "lab:method/vulnerability-weight",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/two-years-only",
+   "p": "lab:raises",
+   "o": "lab:question/real-validation",
+   "anchor": "#outro",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:sim/risk-map",
+   "p": "lab:evaluatedOn",
+   "o": "lab:work/southkorea2013maps",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:sim/chatbot",
+   "p": "lab:evaluatedOn",
+   "o": "lab:work/southkorea2013maps",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/regression",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-regression",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/least-squares",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-regression",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/least-squares",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/r-squared",
+   "p": "lab:broader",
+   "o": "lab:topic/accuracy-metrics",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/correlation-vs-causation",
+   "p": "lab:broader",
+   "o": "lab:topic/probability-statistics",
+   "anchor": "#aiJudge",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/percent-change",
+   "p": "lab:broader",
+   "o": "lab:topic/probability-statistics",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/cumulative-energy",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/solar-energy-proxy",
+   "p": "lab:broader",
+   "o": "lab:topic/feature-engineering",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/vulnerability-weight",
+   "p": "lab:broader",
+   "o": "lab:topic/feature-engineering",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/risk-score",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#bigpic",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/location-privacy",
+   "p": "lab:broader",
+   "o": "lab:topic/privacy",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/button-chatbot",
+   "p": "lab:broader",
+   "o": "lab:topic/deployment",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/two-years-only",
+   "p": "lab:broader",
+   "o": "lab:topic/generalization",
+   "anchor": "#aiJudge",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/heat-days-binary",
+   "p": "lab:broader",
+   "o": "lab:topic/feature-engineering",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/one-line-for-all",
+   "p": "lab:broader",
+   "o": "lab:topic/bias-variance",
+   "anchor": "#s3",
+   "confidence": "high"
+  }
+ ]
+}
