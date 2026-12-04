@@ -49,7 +49,7 @@
       "robot": "jupanbot-v2",
       "prompt_en": "detailed 16-bit SNES-era pixel art, wide hero illustration of a sunlit rooftop lab with a glowing heat-risk map of Korea and solar panels, professor, assistant Haru, abacus bot and fruit fly researcher ... no text, no letters, no logos",
       "source_of": null,
-      "status": "placeholder"
+      "status": "ok"
     },
     {
       "id": "og_01",
@@ -68,7 +68,68 @@
       "robot": "jupanbot-v2",
       "prompt_en": null,
       "source_of": "cover_01",
-      "status": "placeholder"
+      "status": "ok"
+    },
+    {
+      "id": "sc_01_solar",
+      "role": "scene",
+      "embedded_in": "index.html",
+      "key": "img[data-img=sc_01_solar]",
+      "path": "assets/scene/sc_01_solar.webp",
+      "size": [
+        1200,
+        800
+      ],
+      "characters": [
+        "asst",
+        "jupanbot"
+      ],
+      "robot": "jupanbot-v2",
+      "prompt_en": "see IMAGE_PROMPTS.md / gpt jobs.jsonl",
+      "source_of": null,
+      "status": "ok",
+      "generator": "GPT image API"
+    },
+    {
+      "id": "sc_01_map",
+      "role": "scene",
+      "embedded_in": "index.html",
+      "key": "img[data-img=sc_01_map]",
+      "path": "assets/scene/sc_01_map.webp",
+      "size": [
+        1200,
+        800
+      ],
+      "characters": [
+        "doc",
+        "fly",
+        "jupanbot"
+      ],
+      "robot": "jupanbot-v2",
+      "prompt_en": "see IMAGE_PROMPTS.md / gpt jobs.jsonl",
+      "source_of": null,
+      "status": "ok",
+      "generator": "GPT image API"
+    },
+    {
+      "id": "sc_01_shelter",
+      "role": "scene",
+      "embedded_in": "index.html",
+      "key": "img[data-img=sc_01_shelter]",
+      "path": "assets/scene/sc_01_shelter.webp",
+      "size": [
+        1200,
+        800
+      ],
+      "characters": [
+        "asst",
+        "doc"
+      ],
+      "robot": "jupanbot-v2",
+      "prompt_en": "see IMAGE_PROMPTS.md / gpt jobs.jsonl",
+      "source_of": null,
+      "status": "ok",
+      "generator": "GPT image API"
     }
   ],
   "updated": "2026-12-04"

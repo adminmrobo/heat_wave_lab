@@ -31,7 +31,7 @@
 | 경로 | 내용 |
 |---|---|
 | `index.html` | 해설 페이지 (단일 파일, 외부 요청은 글꼴 하나) |
-| `assets/cover/`, `assets/og/` | 표지와 공유 미리보기 (현재 임시 대체 표지) |
+| `assets/cover/`, `assets/og/` | 표지·공유 미리보기·장면 그림 3장 (GPT 이미지 API로 생성) |
 | `IMAGE_PROMPTS.md` | 고해상도 픽셀아트 표지·장면 그림 지시문 |
 | `data/*.csv` | 페이지에 쓴 실제 수치 (온열질환자, 고령인구비율, 2014·2015 비교) |
 | `kg/` | 지식 색인 원본 (kg.json · refs.json · meta.json) |
